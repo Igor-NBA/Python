@@ -1,2 +1,2 @@
 my_name = "Игорь"
-print (my_name)
+print(my_name)
